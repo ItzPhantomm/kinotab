@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KinoTab Motion Fixture</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 16px; }
+    .track { width: 100%; height: 48px; background: #1e293b; border-radius: 999px; position: relative; overflow: hidden; margin: 16px 0; }
+    .dot { width: 40px; height: 40px; border-radius: 999px; background: #38bdf8; position: absolute; top: 4px; left: 4px; animation: slide 1s ease-in-out infinite alternate; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(260px); } }
+    button { background: #0ea5e9; color: #0f172a; border: none; padding: 12px 18px; border-radius: 10px; font-weight: 700; min-height: 44px; }
+    .tiny-btn { padding: 2px 4px; font-size: 10px; min-height: 0; }
+    .overflow-box { width: 540px; height: 24px; background: #ef4444; margin-top: 16px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>KinoTab Test Bench</h1>
+  <div class="track"><div class="dot"></div></div>
+  <input id="email" type="email" placeholder="dev@kinotab.dev" />
+  <button id="toggle-btn" onclick="document.body.dataset.toggled = 'yes'; this.textContent = 'Toggled!'">Toggle State</button>
+  <button class="tiny-btn">x</button>
+  <img src="/missing-image.png" alt="broken test" />
+  <div class="overflow-box">Intentional overflow</div>
+  <script>console.error("fixture console error");</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+# Built binaries & release artifacts
+dist/
+*.test
+*.out
+
+# Ephemeral runtime & capture outputs
+captures/
+sessions/
+pids/
+*.sock
+*.pid
+*.log
+tmp/
+.kinotab/
+
+# Secrets, tokens & local environment
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials.json
+hosts.yml
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Node wrapper cache (if ever run locally)
+node_modules/

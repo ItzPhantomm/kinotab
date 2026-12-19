@@ -1,0 +1,33 @@
+{
+  "name": "kinotab",
+  "version": "0.1.0",
+  "description": "The pocket-fast browser for AI agents — real pixels, 14fps motion bursts, zero bloat.",
+  "license": "MIT",
+  "bin": {
+    "kinotab": "bin/kinotab.js"
+  },
+  "files": [
+    "bin/kinotab.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "android"
+  ],
+  "cpu": [
+    "arm64",
+    "x64"
+  ],
+  "keywords": [
+    "mcp",
+    "browser",
+    "ai-agent",
+    "termux",
+    "android",
+    "cdp",
+    "screenshot"
+  ]
+}
